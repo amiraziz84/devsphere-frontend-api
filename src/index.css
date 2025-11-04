@@ -1,0 +1,51 @@
+/* ===== Global Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Global Body ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ===== App Layout (Navbar + Sidebar + Main Content) ===== */
+.app-layout {
+  display: flex;
+  margin-top: 65px; /* matches navbar height */
+}
+
+/* ===== Main Content Area ===== */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  margin-left: 220px; /* matches sidebar width */
+  transition: margin-left 0.3s ease;
+}
+
+/* When Sidebar is collapsed (optional future toggle state) */
+.main-content.sidebar-collapsed {
+  margin-left: 60px;
+}
+
+/* ===== Links Default Style ===== */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== Scrollbar Customization (optional) ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}

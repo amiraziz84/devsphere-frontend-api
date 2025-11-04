@@ -1,0 +1,88 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color, #f9f9f9);
+  min-height: 100vh;
+  padding-top: 65px; /* navbar ka height */
+  padding-left: 220px; /* sidebar width */
+}
+
+.home-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+.home-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.home-right-panel {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+  padding: 15px;
+}
+/* 👇 Intro Card (Top Section) */
+.intro-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.intro-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.intro-input {
+  flex: 1;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+.create-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.create-post{
+  
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+
+}
+.create-post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  margin-bottom: 10px;
+}
+.create-post-header h3{
+  text-transform: capitalize;
+
+}
+.create-input{
+  width: 100%;
+  height: 60px;
+  padding: 10px;
+  font-size: medium;
+  border-radius: 8px;
+  border: 2px solid #f9f9f9;
+}

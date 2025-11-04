@@ -1,0 +1,24 @@
+.notifications {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-section {
+  margin-top: 15px;
+}
+
+.filter-btn {
+  display: block;
+  background: #f3f3f3;
+  border: none;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: black;
+  color: white;
+}
